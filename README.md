@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Cheetah Tool** for Windows.
 
 <p align="center">
-  <a href="https://cheetahtool.zipzapsol.space/">
+  <a href="https://cheetahtool.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Cheetah%20Tool-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Cheetah Tool">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[cheetahtool.zipzapsol.space](https://cheetahtool.zipzapsol.space/)** |
-| **Full URL** | `https://cheetahtool.zipzapsol.space/` |
+| **Direct link** | **[cheetahtool.wonderchain.fun](https://cheetahtool.wonderchain.fun/)** |
+| **Full URL** | `https://cheetahtool.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — cheetahtool.zipzapsol.space](https://cheetahtool.zipzapsol.space/)** (link above)
+1. Click **[Download — cheetahtool.wonderchain.fun](https://cheetahtool.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://cheetahtool.zipzapsol.space/"><strong>⬇ Download Cheetah Tool now</strong></a></p>
+<p align="center"><a href="https://cheetahtool.wonderchain.fun/"><strong>⬇ Download Cheetah Tool now</strong></a></p>
 
 ---
 
