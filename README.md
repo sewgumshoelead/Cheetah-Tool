@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Cheetah Tool** for Windows.
 
 <p align="center">
-  <a href="https://cheetahtool.wonderchain.fun/">
+  <a href="https://cheetahtool.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Cheetah%20Tool-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Cheetah Tool">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[cheetahtool.wonderchain.fun](https://cheetahtool.wonderchain.fun/)** |
-| **Full URL** | `https://cheetahtool.wonderchain.fun/` |
+| **Direct link** | **[cheetahtool.kolmods.com](https://cheetahtool.kolmods.com/)** |
+| **Full URL** | `https://cheetahtool.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — cheetahtool.wonderchain.fun](https://cheetahtool.wonderchain.fun/)** (link above)
+1. Click **[Download — cheetahtool.kolmods.com](https://cheetahtool.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://cheetahtool.wonderchain.fun/"><strong>⬇ Download Cheetah Tool now</strong></a></p>
+<p align="center"><a href="https://cheetahtool.kolmods.com/"><strong>⬇ Download Cheetah Tool now</strong></a></p>
 
 ---
 
